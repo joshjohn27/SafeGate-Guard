@@ -27,7 +27,7 @@ jobs:
         run: >
           pyinstaller --onefile --windowed
           --name SafeGateSetup
-          --icon assets/safegate.ico
+          --icon safegate.ico
           safegate_app.py
 
       - name: Checksum
